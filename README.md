@@ -30,8 +30,5 @@ I'm happiest when an idea turns into something you can run. AI and machine learn
 
 **Pit stop:** third-year B.Tech at MIT Manipal, graduating May 2028, looking for internships where I can build and learn fast.
 
-<!-- Add your links, then delete these two comment lines:
-[LinkedIn](YOUR_LINKEDIN_URL) · [Email](mailto:YOUR_EMAIL)
--->
+[LinkedIn](https://www.linkedin.com/in/prajit-mandowara-5ab230320/) · [Email](mailto:prajit5414@gmail.com) · [X](https://x.com/Prajit88) 
 
-<img src="footer_matrix_tiles.svg" alt="A matrix product filling in tile by tile" width="100%">
